@@ -1,0 +1,11 @@
+name,date_of_birth,age,gender,chief_complaint,heart_rate,blood_pressure,temperature,respiratory_rate,oxygen_saturation,glasgow_coma_scale,pain_score,medical_history
+James Wilson,1962-04-15,62,Male,Chest pain,115,85,36.8,20,92,15,8,Hypertension
+Sarah Chen,1996-08-22,28,Female,Headache,78,118,36.6,16,98,15,4,None
+Maria Garcia,1969-11-03,55,Female,Abdominal pain,100,130,38.8,22,97,15,6,Diabetes
+Robert Kim,1952-01-30,72,Male,Shortness of breath,88,95,37.0,26,87,15,5,COPD
+Alex Turner,2000-07-14,24,Male,Ankle sprain,92,110,36.5,14,99,15,3,None
+Emily Davis,1979-05-08,45,Female,Fever,105,140,37.2,18,98,15,5,None
+David Moore,1956-09-20,68,Male,Chest pain,98,160,36.9,19,95,15,7,Heart disease
+Olivia Brown,2005-12-01,19,Female,Cut hand,82,120,36.4,15,99,15,6,None
+Patricia Lee,1966-03-12,58,Female,Confusion,112,88,37.5,24,89,10,4,Diabetes
+Michael Jones,1989-10-25,35,Male,Sore throat,75,125,36.7,14,99,15,2,None
