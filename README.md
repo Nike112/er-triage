@@ -161,6 +161,32 @@ AI--Powered-Triage-System-main/
 
 ---
 
+---
+
+## Push to GitHub
+
+The repo is already initialised with an initial commit. To push to GitHub:
+
+1. **Create a new repository** on GitHub (do not add a README or .gitignore).
+
+2. **Add the remote and push** (replace `YOUR_USERNAME` and `YOUR_REPO` with your GitHub username and repo name):
+
+```bash
+cd AI--Powered-Triage-System-main
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git branch -M main
+git push -u origin main
+```
+
+Or with SSH:
+
+```bash
+git remote add origin git@github.com:YOUR_USERNAME/YOUR_REPO.git
+git push -u origin main
+```
+
+---
+
 ## License
 
 Use as per your project terms.
